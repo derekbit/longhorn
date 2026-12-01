@@ -2997,6 +2997,19 @@ spec:
                       type: string
                     instanceManagerName:
                       type: string
+                    reservedStorage:
+                      additionalProperties:
+                        format: int64
+                        type: integer
+                      description: |-
+                        ReservedStorage records scheduling reservations that are committed but
+                        not yet confirmed by the node controller.
+                        Key: "replica/<replica name>". Value: reserved size in bytes.
+                        Keys with any other prefix are reserved for future consumers. They are
+                        kept and fully counted until their owner reconciles them.
+                        These bytes are already included in StorageScheduled.
+                      nullable: true
+                      type: object
                     scheduledBackingImage:
                       additionalProperties:
                         format: int64
