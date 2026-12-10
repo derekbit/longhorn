@@ -60,9 +60,9 @@ image:
       # -- Registry for the Longhorn Manager image.
       registry: ""
       # -- Repository for the Longhorn Manager image.
-      repository: longhornio/longhorn-manager
+      repository: derekbit/longhorn-manager
       # -- Tag for the Longhorn Manager image.
-      tag: master-head
+      tag: pr5143-5355f83
     ui:
       # -- Registry for the Longhorn UI image.
       registry: ""

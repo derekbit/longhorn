@@ -31,7 +31,7 @@ annotations:
     - name: longhorn-engine
       image: longhornio/longhorn-engine:master-head
     - name: longhorn-manager
-      image: longhornio/longhorn-manager:master-head
+      image: derekbit/longhorn-manager:pr5143-5355f83
     - name: longhorn-ui
       image: longhornio/longhorn-ui:master-head
     - name: longhorn-instance-manager
